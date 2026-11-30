@@ -1,5 +1,4 @@
 {
-    "name": "elkhadda/symfony-starter",
     "description": "Symfony 6.1 application skeleton with Docker Compose and PostgreSQL.",
     "type": "project",
     "license": "MIT",
